@@ -30,15 +30,15 @@ namespace PRG_MAUI_Car_Register.ViewModel
             }
         }
 
-        private string registrationNumer = " ";
+        private string registrationNumber = "";
 
-        public string RegistrationNumer
+        public string RegistrationNubmer
         {
-            get { return registrationNumer; }
+            get { return registrationNumber; }
 
             set
             {
-                registrationNumer = value;
+                registrationNumber = value;
 
                 if (PropertyChanged != null)
                 {
@@ -53,7 +53,7 @@ namespace PRG_MAUI_Car_Register.ViewModel
 
         }
 
-        private string manufacturer = " ";
+        private string manufacturer = "";
         public string Manufacturer
         {
             get { return manufacturer; }
@@ -65,7 +65,7 @@ namespace PRG_MAUI_Car_Register.ViewModel
                 {
 
 
-                    PropertyChanged(this, new PropertyChangedEventArgs("RegistrationNumber"));
+                    PropertyChanged(this, new PropertyChangedEventArgs("Manufacturer"));
 
                 }
 
