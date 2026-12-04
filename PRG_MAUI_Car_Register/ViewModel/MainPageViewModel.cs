@@ -14,7 +14,7 @@ namespace PRG_MAUI_Car_Register.ViewModel
         public string SearchResult
 
         {
-            get {return searchResult; }
+            get { return searchResult; }
 
             set
             {
@@ -27,13 +27,91 @@ namespace PRG_MAUI_Car_Register.ViewModel
 
 
                 }
+            }
+        }
+
+        private string registrationNumer = " ";
+
+        public string RegistrationNumer
+        {
+            get { return registrationNumer; }
+
+            set
+            {
+                registrationNumer = value;
+
+                if (PropertyChanged != null)
+                {
+
+
+                    PropertyChanged(this, new PropertyChangedEventArgs("RegistrationNumber"));
+
+                }
+
 
             }
 
         }
 
+        private string manufacturer = " ";
+        public string Manufacturer
+        {
+            get { return manufacturer; }
+
+            set
+            {
+                manufacturer = value;
+                if (PropertyChanged != null)
+                {
+
+
+                    PropertyChanged(this, new PropertyChangedEventArgs("RegistrationNumber"));
+
+                }
+
+
+            }
+
+
+        }
+
+        private string searchRegistrationNumber = "";
+        public string SearchRegistrationNumber
+        {
+            get { return searchRegistrationNumber; }
+            set
+            {
+                searchRegistrationNumber = value;
+                if (PropertyChanged != null)
+
+                {
+                    PropertyChanged(this, new PropertyChangedEventArgs("SearchRegistrationNumber"));
+
+                }
+            }
+
+        }
+
+        private int selectedTypeIndex = 0;
+
+        public int SelectedTypeIndex
+        {
+            get { return selectedTypeIndex; }
+            set
+            {
+                selectedTypeIndex = value;
+                if (PropertyChanged != null)
+                {
+                    PropertyChanged(this, new PropertyChangedEventArgs("SelectedTypeIndex"));
+
+                }
+            }
+        }
+
+
+
+
 
     }
-
 
 }
