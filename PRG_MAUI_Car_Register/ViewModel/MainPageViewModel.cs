@@ -165,13 +165,27 @@ namespace PRG_MAUI_Car_Register.ViewModel
             }
         }
 
+        private ICommand registerCommand;
+        public ICommand RegisterCommand
+        {
+            get { return registerCommand; }
 
-        
+
+        }
+
+        private ICommand searchCommand;
+        public ICommand SearchCommand
+        {
+            get { return searchCommand; }
+        }
         public MainPageViewModel()
         {
 
 
             filteredVehicles = vehicleList;
+
+            registerCommand = new Command(RegisterVehicle);
+            searchCommand = new Command(SearchVehicle);
 
         }
 
@@ -214,6 +228,21 @@ namespace PRG_MAUI_Car_Register.ViewModel
             catch (ArgumentException ex)
             {
                 await Shell.Current.DisplayAlert("Fel", ex.Message, "Okej");
+            }
+        }
+
+        private string selectedCategory = "Alla";
+        public string SelectedCategory
+        {
+            get { return selectedCategory; }
+            set
+            {
+                selectedCategory = value;
+                if (PropertyChanged != null)
+                {
+                    PropertyChanged(this, new PropertyChangedEventArgs("SelectedCategory"));
+                }
+                FilterVehicles(selectedCategory);
             }
         }
 
