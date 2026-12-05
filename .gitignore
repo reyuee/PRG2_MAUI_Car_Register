@@ -361,3 +361,5 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/PRG_MAUI_Car_Register/AppShell.xaml
+/.gitignore

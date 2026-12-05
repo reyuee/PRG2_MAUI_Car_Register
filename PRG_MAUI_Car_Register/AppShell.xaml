@@ -3,13 +3,14 @@
     x:Class="PRG_MAUI_Car_Register.AppShell"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:view="clr-namespace:PRG_MAUI_Car_Register.View"
     xmlns:local="clr-namespace:PRG_MAUI_Car_Register"
     Shell.FlyoutBehavior="Disabled"
     Title="PRG_MAUI_Car_Register">
 
     <ShellContent
         Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
+        ContentTemplate="{DataTemplate view:MainPage}"
         Route="MainPage" />
 
 </Shell>
